@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Генератор HTML</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/scripts.js"></script>
+</head>
+<body>
+    <header>
+      <a
+        href="https://www.elcomspb.ru/"
+        class="logo-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img src="static_files/logo.svg" alt="Elcom logo" class="logo" />
+      </a>
+    </header>
+  <div class="main-container">
+  <div class="left-section">
+  <h2>Генератор почтовой подписи Элком</h2>
+  <form id="textForm" onsubmit="sendText(event)">
+    <textarea name="user_text" rows="10" cols="53" placeholder="Введите текст подписи" required></textarea><br>
+    <div class="input-video-container">
+    <div class="input-button-video-wrapper">
+    <button type="submit">Сгенерировать</button>
+    </div>
+    <video controls>
+            <source src="/static_files/video.mp4" type="video/mp4">  <!-- Назови видос video.mp4 и закинь в папку static_files  -->
+            Ваш браузер не поддерживает видео.
+          </video>
+          </div>
+  </form>
+  <div id="result" style="margin-top: 20px;"></div>
+  
+  </div>
+      <div class="right-section">
+      <div class="right-content">
+        <div class="instructions">
+          <h3 class="title-instruction">Инструкция по установке краткая:</h3>
+          <ol>    
+            <li>Вставьте подпись в генератор.</li>
+            <li>Закройте Thunderbird.</li>
+            <li>Нажмите "Сгенерировать".</li>
+            <li>Скачайте файл подписи.</li>
+            <li>Скачайте установщик (.bat).</li>
+            <li>Оба файла сохраните в одну папку.</li>
+            <li>Запустите autograph.bat.</li>
+            <li>Откройте Thunderbird: подпись будет добавлена автоматически.</li>
+          </ol>
+          <div class="color-red">
+            <p style="color: red;"><b>
+              <h3>Данная автоматизация не работает с почтовым клиентом Outlook.<br>Для замены подписи в Outlook обратитесь в IT-отдел.</h3>
+            </b></p>
+          </div>
+          <h3 class="title-instruction"><b>Инструкция по установке развернутая:</b></h3>
+          <ol>
+            <li>Скопируйте и вставьте вашу подпись в поле в левой части генератора.</li>
+            <li>Если у вас нет готовой подписи вы можете ее самостоятельно придумать.</li>
+            <li>Закройте почтовый клиент Thunderbird!</li>
+            <li>Как только текст подписи будет готов к преобразованию/созданию, в левой нижней части генератора под полем для текста нажмите "Сгенерировать".</li>
+            <li>Затем скачайте файл подписи (кнопка "скачать подпись" появится после генерации подписи) и сохраните на вашем устройстве подтвердив скачивание в верхнем правом углу браузера.</li>
+            <li>Затем нажмите "Скачать установщик(.bat)", начнется установка, при необходимости нажмите подтверждение.</li>
+            <li>Установщик запросит место сохранения на вашем устройстве, выберете удобную для вас папку. Оба файла после сохранения должны находятся в одной папке и на одном устройстве. 
+                Будьте внимательны, данная подпись может быть сгенерирована  только при работе в корп. сети или внутри удалённого рабочего стола, за пределами нашей сети нет доступа к сайту.</li>
+            <li>После сохранения запустите скаченный вами файл: <b>autograph.bat</b></li>
+            <li>По завершении откройте Thunderbird. Ваша подпись уже будет автоматически сгенерирована и добавлена в письмо.</li>
+          </ol>
+        </div>
+        </div>
+        
+        <a href="/static_files/autograph.bat" download="autograph.bat" 
+        class="button-like">
+            Скачать установщик (.bat)
+        </a>
+</body>
+</html>

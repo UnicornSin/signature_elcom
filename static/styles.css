@@ -1,0 +1,210 @@
+body {
+    font-family: 'Manrope', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: relative;
+}
+
+header {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 12px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 40px;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    height: 40px;
+    margin: 24px 24px;
+}
+
+.main-container {
+    display: flex;
+    flex: 1;
+    padding: 20px 20px 50px 20px;
+}
+
+.left-section {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.right-section {
+    flex: 1;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    color: rgb(0, 98, 115);
+    font-weight: 700;
+    margin-top: 0;
+}
+
+
+.title-instruction, h2 {
+    color: rgb(0, 98, 115);
+}
+
+.signature-box {
+    border: 2px solid rgb(0, 98, 115);
+    border-radius: 10px;
+    background-color: rgb(0, 98, 115);
+    color: white;
+    padding: 5px;
+    margin: 5px 0;
+    height: 80px;
+    width: 130px;
+}
+
+.signature-box h3 {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.orange-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background-color: #FFA500;
+    margin-bottom: 20px;
+}
+
+.logo-container {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+textarea {
+    font-family: 'Manrope', sans-serif;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 800px;
+    min-height: 200px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+button {
+    font-family: 'Manrope', sans-serif;
+    background-color: rgb(0, 98, 115);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 0;
+    width: max-content;
+}
+
+button:hover {
+    background-color: rgb(0, 80, 95);
+}
+
+.color-red {
+    color: red;
+}
+
+.instructions {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.button-like, .download-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgb(0, 98, 115);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    border: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    user-select: none;
+}
+
+.button-like:hover, .download-btn:hover {
+    background-color: rgb(0, 80, 95);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-video-container {
+    display: flex;
+    gap: 180px;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+}
+
+.input-button-video-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+video {
+    max-width: 480px;
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+    margin: 0;
+    display: block;
+}
+
+.signature-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.right-content {
+    margin-top: 50px;
+}
+
+h3.title-instruction b {
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .input-video-container {
+        flex-direction: column;
+    }
+
+    video {
+        max-width: 100%;
+    }
+
+    .left-section, .right-section {
+        padding: 0;
+    }
+}

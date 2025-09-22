@@ -10,7 +10,7 @@ async function sendText(event) {
       const data = await response.json();
       const resultDiv = document.getElementById("result");
       resultDiv.innerHTML = `
-        <p>Файл подписи сгенерирован</p>
+        <p class="information_text_download">Файл подписи <br>сгенерирован</p>
         <a href="${data.html_url}" download>
       <button type="button">Скачать</button>
     </a>`;

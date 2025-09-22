@@ -109,7 +109,7 @@ button {
     cursor: pointer;
     font-weight: 500;
     margin-top: 0;
-    width: max-content;
+    width: 130px;
 }
 
 button:hover {
@@ -189,6 +189,14 @@ video {
 
 h3.title-instruction b {
     font-weight: 700;
+}
+
+.information_text_download {
+    height: auto;
+    border-radius: 5px;
+    padding: 10px 10px;
+    color: white;
+    background-color: rgb(0, 98, 115);
 }
 
 @media (max-width: 768px) {

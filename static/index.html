@@ -17,16 +17,17 @@
         <img src="static_files/logo.svg" alt="Elcom logo" class="logo" />
       </a>
 
+      
+    </header>
+  <div class="main-container">
+  <div class="left-section">
+  <h2>Генератор почтовой подписи:</h2>
       <nav class="country-links">
     <span class="country-badge active-country">РФ (Элком)</span>
     <span class="country-badge">Узбекистан (NEWEK INDUSTRY CO)</span>
     <span class="country-badge">Кыргызстан (ОсОО «ЭСКью»)</span>
     <span class="country-badge">Казахстан (TOO (ЭСКью) ESQ)</span>
       </nav>
-    </header>
-  <div class="main-container">
-  <div class="left-section">
-  <h2>Генератор почтовой подписи Элком</h2>
   <form id="textForm" onsubmit="sendText(event)">
     <textarea name="user_text" rows="10" cols="53" placeholder="Введите текст подписи" required></textarea><br>
     <div class="input-video-container">
@@ -48,8 +49,9 @@
       <div class="right-content">
         <div class="instructions">
           <h3 class="title-instruction">Инструкция по установке краткая:</h3>
-          <ol>    
-            <li>Вставьте подпись в генератор.</li>
+          <ol>
+            <li>Выберите юр. лицо (или филиал) для создания подписи.</li>    
+            <li>Вставьте текст подписи в поле ввода.</li>
             <li>Закройте Thunderbird.</li>
             <li>Нажмите "Сгенерировать".</li>
             <li>Скачайте файл подписи.</li>
@@ -65,6 +67,7 @@
           </div>
           <h3 class="title-instruction"><b>Инструкция по установке развернутая:</b></h3>
           <ol>
+            <li>В шапке генератора выберите юридическое лицо (или филиал), для которого необходимо сгенерировать подпись.</li>
             <li>Скопируйте и вставьте вашу подпись в поле в левой части генератора.</li>
             <li>Если у вас нет готовой подписи вы можете ее самостоятельно придумать.</li>
             <li>Закройте почтовый клиент Thunderbird!</li>
